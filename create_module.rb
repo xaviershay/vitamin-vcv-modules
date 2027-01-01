@@ -198,7 +198,7 @@ def update_src(module_name, src, components)
   end
 end
 
-unless File.exists?(cpp_file)
+unless File.exist?(cpp_file)
   File.write(cpp_file, src)
 end
 
